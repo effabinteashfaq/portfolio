@@ -4,7 +4,7 @@ export const site = {
   cv: '/cv/Effa_binte_Ashfaq_CV.pdf',
   email: 'effabinteashfaq@gmail.com',
   linkedin: 'https://www.linkedin.com/in/effa-binte-ashfaq',
-  footerLog: 'effa last seen: somewhere between an audit checklist and a SIEM query',
+  footerLog: 'effa last seen: triaging alerts between lectures',
 };
 
 // id = section id on the home page, label = text in the room bar
