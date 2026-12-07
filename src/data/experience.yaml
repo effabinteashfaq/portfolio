@@ -1,4 +1,18 @@
 # Veranda: experience, newest first
+- id: abhi
+  order: 0
+  current: true
+  role: Cybersecurity Operations Analyst L2
+  org: ABHI Microfinance Bank
+  location: Islamabad
+  dates: December 2026 – present
+  line: "Level 2: the alerts that made it past level 1. Those are mine."
+  logo: assets/figures/abhi-mark.png
+  facts:
+    - { key: role, value: L2 · SOC }
+    - { key: sector, value: banking }
+    - { key: focus, value: triage · investigation }
+
 - id: haumaru-whanau
   order: 1
   role: GRC Intern

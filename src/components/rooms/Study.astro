@@ -47,14 +47,10 @@ const kicker = (p: any) => [p.data.status, p.data.venue, p.data.date].filter(Boo
           <div class="postcard__back">
             <div class="postcard__top">
               <span class="postcard__greeting">Greetings from {dr.city} · {d.data.years}</span>
-              {isMs ? (
-                <div class="stamp stamp--emblem" aria-hidden="true">
-                  <AssetImage src="assets/figures/mcs-emblem.png" alt="" width={42} />
-                  <span>PAKISTAN</span>
-                </div>
-              ) : (
-                <svg class="stamp" viewBox="0 0 70 84" aria-hidden="true" focusable="false"><rect x="2" y="2" width="66" height="80" fill="#FBF4E6" stroke="#C0623A" stroke-width="2" stroke-dasharray="4 3"/><rect x="10" y="10" width="50" height="50" fill="#7FB9DD"/><path d="M10 50 L24 34 L34 44 L46 28 L60 46 V60 H10 Z" fill="#2E6AA3"/><text x="35" y="74" text-anchor="middle" font-family="Karla, sans-serif" font-size="9" font-weight="700" fill="#C0623A">PAKISTAN</text></svg>
-              )}
+              <div class={`stamp stamp--emblem${isMs ? '' : ' stamp--air'}`} aria-hidden="true">
+                <AssetImage src={isMs ? 'assets/figures/mcs-emblem.png' : 'assets/figures/air-university-logo.png'} alt="" width={42} />
+                <span>PAKISTAN</span>
+              </div>
             </div>
             <h4 class="postcard__degree">{d.data.degree}</h4>
             <p class="postcard__school">{d.data.school}</p>
@@ -196,6 +192,8 @@ const kicker = (p: any) => [p.data.status, p.data.venue, p.data.date].filter(Boo
   }
   .stamp--emblem :global(img) { width: 42px; height: 42px; display: block; }
   .stamp--emblem span { font-size: 8px; font-weight: 700; letter-spacing: 0.5px; color: #2F6B3F; }
+  .stamp--air { border-color: #1F6FB2; }
+  .stamp--air span { color: #1F6FB2; }
   .postcard__degree { font-size: clamp(28px, 4vw, 34px); line-height: 1.1; }
   .postcard__school { margin: 0; font-weight: 700; color: var(--pine); }
   .postcard__line { margin: 0; font-family: var(--font-display); font-style: italic; font-size: 20px; line-height: 1.45; color: var(--ink-soft); }

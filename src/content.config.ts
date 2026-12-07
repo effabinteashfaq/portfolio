@@ -65,6 +65,10 @@ const experience = defineCollection({
     dates: z.string(),
     line: z.string(),
     certificate: asset.optional(),
+    // current: shown as the wide "now" card above the others
+    current: z.boolean().optional(),
+    logo: asset.optional(),
+    facts: z.array(z.object({ key: z.string(), value: z.string() })).optional(),
   }),
 });
 
